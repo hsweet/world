@@ -1,7 +1,9 @@
 {t:Simcha Set}
-{titles:left}
+#{titles:left}
 {ci:Hava Nagila}
-{col:2}
+{columns:2}
+#{transpose:-3}
+
 [D]Hava nagila, hava nagila
 [Gm]Hava nagila [D]ve-[Cm]nis'mec[D]ha  2X
 
@@ -24,22 +26,23 @@ He[Bb]venu [Dm]shalom, shalom
 
 [A7]Shalom [Bb6]alei[A7]chem. (1ST TIME)
 [A7]Shalom alei[Dm]chem.      (2ND TIME)  
+
 {colb}
 {ci:Siman Tov Umazal Tov}
-[Fm]Siman tov umazal tov
+[Dm]Siman tov umazal tov
 Umazal tov vesiman tov
-[Ab]Siman tov umazal tov
+[F]Siman tov umazal tov
 Umazal tov vesiman tov
-[Bbm]Siman tov umazal tov
-Umazal tov ve[Fm]siman tov
-[Bbm]Yehe [C7]la[Fm]nu.
+[G]Siman tov umazal tov
+Umazal tov ve[Dm]siman tov
+[G]Yehe [A7]la[Dm]nu.
 
-[Ab]Yehe lanu, [Eb7]yehe [Ab]lanu
-[Bbm]Ulechol [Ab]Yisrael.  (2X)
-[Fm]Yehe lanu, [Bbm]yehe [Fm]lanu
-[Bbm]Ulechol [Fm]Yisrael.
-[Fm]Yehe lanu, [Bbm]yehe [Fm]lanu
-[Bbm]Ule[C7]chol [Fm]Yisrael.
+[F]Yehe lanu, [Eb7]yehe [F]lanu
+[G]Ulechol [F]Yisrael.  (2X)
+[Dm]Yehe lanu, [G]yehe [Dm]lanu
+[G]Ulechol [Dm]Yisrael.
+[Dm]Yehe lanu, [G]yehe [Dm]lanu
+[G]Ule[A7]chol [Dm]Yisrael.
 
 {ci:Artza Alinu}
 [Dm]Artza alinu, [Gm]Artza alinu, [Dm]Artza [A7]ali-i-[Dm]nu 2X
@@ -48,30 +51,5 @@ Umazal tov ve[Fm]siman tov
 [Am]aval od [A7]lo kat[Dm]zarnu.
 
 {ns}
-{t:Bashana Haba'ah}
-[Dm]Bashana haba'ah [Gm7]neshev al hamir[F]peset
-Venis[Bb]por tzipo[A7]rim node[Dm]dot
-Yeladim bechufsha yes[Gm]achaku to[F]feset
-Bein ha[E7]bayit ul[G]vein hasa[Dm]dot[D7]
 
-{soc} 
-Od ti[Gm]reh od ti[C7]reh
-Kama [F]tov yihe[Bb]yeh
-Basha[Gm6]na basha[A7]na haba'[Dm]ah 
-Od ti[Gm]reh od ti[C7]reh
-Kama [F]tov yihe[Bb]yeh
-Basha[Gm6]na basha[A7]na haba'[Dm]ah 
-{eoc}
- 
-Anavim adumim yavshilu ad ha'erev
-Veyugshu tzonenim lashulchan
-Veruchot redumim yisu el eim haderech
-Itonim yeshanim ve'anan
-
-Bashana haba'ah
-Nifros kapot yadayim
-Mul ha'or hanigar halavan
-Anafa levana
-Tifros be'or k'nafayim
-Vehashemesh tizrach betochan
 

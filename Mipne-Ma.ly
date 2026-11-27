@@ -93,7 +93,7 @@ melody = \relative c' {
     c4 a g f8 g
 
     a2 a
-    g2 f4. f8
+    g2 f4. \breathe f8 _rit
     g8 (f g f) g4 a |
     g f d r
   }
@@ -139,7 +139,8 @@ melody = \relative c' {
 
   well. _ _
   I have fall -- en
-  So that I can rise back up again
+  So that I can rise back up a -- gain,
+  I have fall -- en.....
 }
 %################################# Chords #######################
 harmonies = \chordmode {
@@ -200,7 +201,7 @@ harmonies = \chordmode {
   >>
   \header{
     title= "Mipney Ma"
-    subtitle="(draft)"
+    subtitle=""
     composer= ""
 
     instrument =""

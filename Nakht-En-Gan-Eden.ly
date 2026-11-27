@@ -8,7 +8,7 @@
 }
 date = #(strftime "%d-%m-%Y" (localtime (current-time)))
 
-%\markup{ \italic{ " Updated " \date  }  }
+\markup{ \italic{ " Updated " \date  }  }
 
 %\markup{ Got something to say? }
 
@@ -122,69 +122,37 @@ melody =   \relative c' {
 harmonies = \chordmode {
   s8*3
   d2*3:m
-  %r2*2
   c2:7
   f2*3
-  %r2*2
   c2:7
-  f4
-  c4:7
-  f2
-  a2:7
-  d4:m
-  c4:7
-  f2
-  a2:7
-  d2:m
-  a2:7
-  %b part
-  d2*2:m
-  %r2
-  d2:7
-  g2*2:m
-  %r2
-  a2:7
-  d4*3:m
-  %r4
-  c4:7
-  f2
-  f4
-  d4:7
-  g4*3:m
-  %r4
-  a4:7
-  d2:m
-  a2:7 %first end
-  d2:m
-  g2:m %2nd end
-  a2:7
-  d4*3:m
-  %r4
-  a4:7
-  %C part
-  d4*3:m
-  %r4
-  a4:7
-  d2:m
-  a4:7
-  d4*3:m
-  %r4
-  a4:7
-  d2*2:m
-  %r2
-  d2
   f2*2
-  %r2
+  a2:7
+  d2:m
+  a2*2:7
+  d2*2:m
+  d2*2:m
+  %b part
+
+  d2*2:m
+  d2:7
+  g2*3:m
+  a4*3 c4
+  f2*2
+  g2*2:m
+  d2:m
+  a2:7
+  d2*2:m
+  % 2nd end
+  a2:7
+  d2*2:m
+  %c
+  d2*7:m
+  d2
+  f2*3
   g2:m
+  a2*3:7
   d2:m
-  a2:7
-  d4*3:m
-  %r4
-  a2:7
   d2:m
-
-
-
 }
 
 \score {
@@ -206,41 +174,9 @@ harmonies = \chordmode {
   \midi{\tempo 4 = 120}
   \layout{indent = 1.0\cm}
 }
-%{
-% more verses:
-\markup{}
-\markup {
-  \fill-line {
-    \hspace #0.1 % distance from left margin
-    \column {
-      \line { "1."
-        \column {
-          ""
-        }
-      }
-      \hspace #0.2 % vertical distance between verses
-      \line { "2."
-        \column {
-         ""
-        }
-      }
-    }
-    \hspace #0.1  % horiz. distance between columns
-    \column {
-      \line { "3."
-        \column {
-          ""
-        }
-      }
-      \hspace #0.2 % distance between verses
-      \line { "4."
-        \column {
-         ""
-        }
-      }
-    }
-    \hspace #0.1 % distance to right margin
-  }
-}
 
+
+%{
+convert-ly (GNU LilyPond) 2.26.0  convert-ly: Processing `'...
+Applying conversion:     The document has not been changed.
 %}

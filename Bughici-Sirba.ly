@@ -9,7 +9,7 @@
 }
 date = #(strftime "%d-%m-%Y" (localtime (current-time)))
 
-\markup{ \italic{ \date }  }
+\markup{\italic{ \date }  }
 
 \markup{Form: AA-BB-ABC}
 
@@ -88,7 +88,7 @@ melody = \relative c'' {
       \tuplet 3/2{b8 bf b} g4-4
     }
 
-    fs8 g a as
+    fs8-3 g a as
     cs8 as cs d
 
     e4. d8

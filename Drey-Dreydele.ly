@@ -22,7 +22,7 @@ melody = \relative c' {
   %\partial 16*3 a16 d f   %lead in notes
 
   \repeat volta 2{
-  \mark \default
+    \mark \default
     d4  f16 g f e
     d16 cs d e f8. e16|
     d16 cs d e f e f g|
@@ -36,7 +36,7 @@ melody = \relative c' {
   %\alternative { { }{ } }
 
   \repeat volta 2{
-  \mark \default
+    \mark \default
     f8 g a a
     a8 a a r
     a16 a a8 a g
@@ -59,13 +59,13 @@ melody = \relative c' {
   }
   % \alternative { { }{ } }
   \repeat volta 2{
-  \mark \default
+    \mark \default
     d4 f16 g f e
     d8 d d e
     f8. e16 f f g g|
-    a8 f r e|
+    a8 f r4|
 
-    f8 g c bf
+    f8 a c bf
     a8 g f g
     a8 g f e
     f8 d r4

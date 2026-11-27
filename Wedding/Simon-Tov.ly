@@ -100,7 +100,8 @@ harmonies = \chordmode {
 
 \score {
   % transpose score below
-  %\transpose d a
+
+  \transpose f d
   <<
     \new ChordNames {
       \set chordChanges = ##f
